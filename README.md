@@ -1,9 +1,8 @@
 
 # Bài tập DSA - Mảng & Cấu trúc dữ liệu
 
-## 1. Luyện tập LeetCode: Mảng (Dễ)
+## 1. Luyện tập LeetCode: 
 - Làm 3 bài "Easy" trên LeetCode thuộc chủ đề Arrays.
-- Ví dụ:
   - [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
   - [35. Search Insert Position](https://leetcode.com/problems/search-insert-position/)
   - [169. Majority Element](https://leetcode.com/problems/majority-element/)
